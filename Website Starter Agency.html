@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Local Website Starter Agency</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Header -->
+  <header>
+    <div class="logo">
+      <img src="Minimalist Laptop Logo Design.png" alt="Local Website Starter Agency Logo" />
+      <h1>Local Website Starter Agency</h1>
+    </div>
+    <nav>
+      <ul>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#portfolio">Portfolio</a></li>
+        <li><a href="#pricing">Pricing</a></li>
+        <li><a href="#contact" class="btn">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="hero-text">
+      <h2>Affordable Websites for Local Businesses</h2>
+      <p>We design simple, fast, and responsive starter websites for shops, salons, restaurants, and startups in your city.</p>
+      <a href="#contact" class="btn">Get Started</a>
+    </div>
+  </section>
+
+  <!-- Services -->
+  <section id="services" class="section">
+    <h2>Our Services</h2>
+    <div class="grid">
+      <div class="card">
+        <h3>Website Creation</h3>
+        <p>Fast, responsive, and SEO-ready websites for local businesses.</p>
+      </div>
+      <div class="card">
+        <h3>Branding</h3>
+        <p>Custom logo and brand identity packages to stand out locally.</p>
+      </div>
+      <div class="card">
+        <h3>SEO Setup</h3>
+        <p>Local SEO setup to help your business show up on Google Maps.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Portfolio -->
+  <section id="portfolio" class="section">
+    <h2>Recent Projects</h2>
+    <div class="grid">
+      <div class="card">Bakery Website</div>
+      <div class="card">Salon Website</div>
+      <div class="card">Plumber Website</div>
+    </div>
+  </section>
+
+  <!-- Pricing -->
+  <section id="pricing" class="section">
+    <h2>Our Packages</h2>
+    <div class="grid">
+      <div class="card">
+        <h3>Starter</h3>
+        <p class="price">₹4,999</p>
+        <p>3 pages • SEO-ready • Mobile responsive</p>
+      </div>
+      <div class="card">
+        <h3>Pro</h3>
+        <p class="price">₹8,999</p>
+        <p>6 pages • Branding • Google My Business</p>
+      </div>
+      <div class="card">
+        <h3>E-commerce</h3>
+        <p class="price">From ₹14,999</p>
+        <p>Online store • Payments • WhatsApp integration</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="section">
+    <h2>Contact Us</h2>
+    <form id="contactForm" name="contact" method="POST" data-netlify="true">
+      <input type="hidden" name="form-name" value="contact" />
+      <input type="text" name="name" id="name" placeholder="Your Name" required />
+      <input type="email" name="email" id="email" placeholder="Your Email" required />
+      <textarea name="message" id="message" placeholder="Your Message" rows="4" required></textarea>
+      <button type="submit" class="btn">Send Message</button>
+      <p id="formMessage"></p>
+    </form>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>© <span id="year"></span> Local Website Starter Agency</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
